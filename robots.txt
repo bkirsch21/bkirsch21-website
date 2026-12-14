@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bkirsch21.github.io/bkirsch21-website/sitemap.xml
